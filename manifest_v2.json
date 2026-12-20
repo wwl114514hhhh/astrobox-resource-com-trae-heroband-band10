@@ -1,12 +1,13 @@
 {
   "item": {
-    "id": "com.trae.heroband.band10",
+    "id": "io.github.wwl114514hhhh.heroband",
     "restype": "quick_app",
     "name": "英雄手环",
     "description": "英雄手环是一款英雄变身主题的互动模拟应用，包含11款英雄剪影。点按上方或下方切换英雄，顶部长按随机选择；点按表盘触发红白闪烁与震动，约3秒后自动复位。",
     "preview": [
       "media/6a6042070905f70792973169_01_hero_intro_3x4.png",
       "media/6a6042070905f70792973169_02_hero_roster_3x4.png",
+      "media/6a6042070905f70792973169_05_hero_cover_3x2.png",
       "media/retouch_2026121921274564.jpg"
     ],
     "icon": "media/6a6042070905f70792973169_04_hero_band_icon_1x1.webp",
